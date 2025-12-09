@@ -20,27 +20,29 @@
 
     <!--  a  -->
     <!-- Yandex.Metrika counter -->
-    <script type="text/javascript">
-        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
-        ym(96066268, "init", {
-             clickmap:true,
-             trackLinks:true,
-             accurateTrackBounce:true,
-             webvisor:true
-        });
-    </script>
-    <noscript>
-        <div><img src="https://mc.yandex.ru/watch/96066268" style="position:absolute; left:-9999px;" alt=""/></div>
-    </noscript>
+    <!--    <script type="text/javascript">-->
+    <!--        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};-->
+    <!--        m[i].l=1*new Date();-->
+    <!--        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}-->
+    <!--        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})-->
+    <!--        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");-->
+    <!--        ym(96066268, "init", {-->
+    <!--             clickmap:true,-->
+    <!--             trackLinks:true,-->
+    <!--             accurateTrackBounce:true,-->
+    <!--             webvisor:true-->
+    <!--        });-->
+    <!--    </script>-->
+    <!--    <noscript>-->
+    <!--        <div><img src="https://mc.yandex.ru/watch/96066268" style="position:absolute; left:-9999px;" alt=""/></div>-->
+    <!--    </noscript>-->
     <!-- /Yandex.Metrika counter -->
 
 </head>
 <body>
 <header>
+    <span style="position: absolute; top: 0; left: 0; color: red">DEV BRANCH. no metrica</span>
+
     <div class="topnav">
         <a href=""><b>Igor Tropitsyn</b> <i class="fa-brands fa-python"></i> Developer</a>
         <!--    <span class="span-header">More</span>-->
@@ -72,6 +74,16 @@
     <!--    </nav>-->
     <!--</section>-->
 
+    <img style="
+        margin: 50px auto -110px auto;
+        padding: 10px;
+        display: block;
+
+        /*border-color: white;*/
+        /*border-width: 10px;*/
+        border-radius: 50%; width: 200px; height: 200px; object-fit: cover"
+         src="photo.png" alt="img">
+
     <section>
         <h1 id="about">About me</h1>
         <p>👋 Hello, I am Igor, Backend Developer</p>
@@ -84,16 +96,25 @@
     <section>
         <h1 id="portfolio">My Portfolio</h1>
         <p><i>My Projects:</i></p>
-        <br/>
+        <br>
+
+        <img style="width: 450px; height: 200px;
+        margin: auto;
+        object-fit: cover;
+        border-radius: 10px;
+        box-shadow: 0 0 15px 0 #c6c6c6;
+        "
+        src="https://raw.githubusercontent.com/AdventurousCake/django_english_project/refs/heads/master/readme_imgs/1.png" alt="">
 
         <p>⚡ Django English project <a href="https://engproj9.servehttp.com/">(open project)</a><br/>
             The English Fixer project allows you to correct errors in English sentences <br/>by rephrasing sentences
-            using the reverso.net API.<br/>
+            using the reverso.net API.
+            <br>
             It also provides all the necessary information on a single page.<br/><br/>
 
-            ⚡ Django forms project<br/>
-            ⚡ Python backend projects<br/>
-            ⚡ Personal telegram bot with habits and activity tracking
+            ⚡ Python backend projects
+            <br>
+            ⚡ Personal telegram bot with activity tracking
         </p>
         <!--<img src="imcg.png" alt="img">-->
     </section>
@@ -113,7 +134,7 @@
     </section>
 </div>
 
-<script src="index.js"></script>
+<script src="index.js" defer></script>
 
 </body>
 </html>

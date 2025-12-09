@@ -168,13 +168,13 @@ button {
     }
 }
 
-img {
-    /*width: 100%;*/
-    margin: auto;
-    padding: 4em;
-    display: block;
-    width: 200px;
-}
+/*img {*/
+/*    !*width: 100%;*!*/
+/*    margin: auto;*/
+/*    padding: 4em;*/
+/*    display: block;*/
+/*    width: 200px;*/
+/*}*/
 
 ul {
     /*list-style: decimal;*/
